@@ -1,3 +1,5 @@
+![Book Finder — MLOps](midnight/banner.svg)
+
 # Book Finder — MLOps Recommendation Engine
 
 Book Finder is a full-stack book discovery platform and content-based recommendation system. Built on a dataset of over **271,000 books**, it uses TF-IDF feature extraction and Nearest Neighbors cosine distance to surface relevant reading recommendations.
@@ -5,6 +7,14 @@ Book Finder is a full-stack book discovery platform and content-based recommenda
 The project incorporates an end-to-end MLOps pipeline for dataset versioning (DVC), experiment tracking (MLflow), and automated data drift monitoring (Evidently AI).
 
 ---
+
+## Recommendation pipeline
+
+**Validate** → **Preprocess** → **Train** · [DVC stages](dvc.yaml)
+
+| Input | Representation | Ranking |
+| --- | --- | --- |
+| Title, author and publisher | TF-IDF vectors | Nearest neighbors by cosine distance |
 
 ## Key Features
 

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="166" viewBox="0 0 1040 166" font-family="Segoe UI,Arial,sans-serif">
+<title>Book Finder</title>
+<defs>
+<linearGradient id="ink" x2="1" y2=".4"><stop stop-color="#0d1117"/><stop offset="1" stop-color="#18182e"/></linearGradient>
+<linearGradient id="pulse"><stop stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#a1b5ff" opacity=".15"/></pattern>
+</defs>
+<rect x="1" y="1" width="1038" height="164" rx="20" fill="url(#ink)" stroke="#333752"/>
+<rect x="620" width="410" height="162" fill="url(#grid)"/><text x="37" y="47" fill="#67e8f9" font-size="18" font-weight="600" letter-spacing="3">MLOPS</text><text x="34" y="119" fill="#f0f6fc" font-size="58" font-weight="700" letter-spacing="-2">Book Finder</text><g transform="translate(420 -27) scale(.37 .7)"><rect x="580" y="8" width="450" height="280" fill="url(#grid)"/><path d="M580 178 C720 170 756 -55 858 118 S985 258 1050 124" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity="1"/>
+<path d="M580 180 C720 165 756 -44 858 121 S985 250 1050 122" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+<path d="M580 182 C720 160 756 -33 858 124 S985 242 1050 120" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+<path d="M580 184 C720 155 756 -22 858 127 S985 234 1050 118" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+<path d="M580 186 C720 150 756 -11 858 130 S985 226 1050 116" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+<path d="M580 188 C720 145 756 0 858 133 S985 218 1050 114" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+<path d="M580 190 C720 140 756 11 858 136 S985 210 1050 112" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity="1"/>
+<path d="M580 192 C720 135 756 22 858 139 S985 202 1050 110" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+<path d="M580 194 C720 130 756 33 858 142 S985 194 1050 108" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+<path d="M580 196 C720 125 756 44 858 145 S985 186 1050 106" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+<path d="M580 198 C720 120 756 55 858 148 S985 178 1050 104" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+<path d="M580 200 C720 115 756 66 858 151 S985 170 1050 102" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+<path d="M580 202 C720 110 756 77 858 154 S985 162 1050 100" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity="1"/>
+<path d="M580 204 C720 105 756 88 858 157 S985 154 1050 98" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+<path d="M580 206 C720 100 756 99 858 160 S985 146 1050 96" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+<path d="M580 208 C720 95 756 110 858 163 S985 138 1050 94" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+<path d="M580 210 C720 90 756 121 858 166 S985 130 1050 92" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+<path d="M580 212 C720 85 756 132 858 169 S985 122 1050 90" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+<path d="M580 214 C720 80 756 143 858 172 S985 114 1050 88" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity="1"/>
+<path d="M580 216 C720 75 756 154 858 175 S985 106 1050 86" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+<path d="M580 218 C720 70 756 165 858 178 S985 98 1050 84" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+<path d="M580 220 C720 65 756 176 858 181 S985 90 1050 82" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+<path d="M580 222 C720 60 756 187 858 184 S985 82 1050 80" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+<path d="M580 224 C720 55 756 198 858 187 S985 74 1050 78" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+<path d="M580 226 C720 50 756 209 858 190 S985 66 1050 76" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity="1"/>
+<path d="M580 228 C720 45 756 220 858 193 S985 58 1050 74" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+<path d="M580 230 C720 40 756 231 858 196 S985 50 1050 72" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+<path d="M580 232 C720 35 756 242 858 199 S985 42 1050 70" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+<path d="M580 234 C720 30 756 253 858 202 S985 34 1050 68" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+<path d="M580 236 C720 25 756 264 858 205 S985 26 1050 66" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+<path d="M580 238 C720 20 756 275 858 208 S985 18 1050 64" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity="1"/>
+<path d="M580 240 C720 15 756 286 858 211 S985 10 1050 62" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+<path d="M580 242 C720 10 756 297 858 214 S985 2 1050 60" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+<path d="M580 244 C720 5 756 308 858 217 S985 -6 1050 58" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+<path d="M580 246 C720 0 756 319 858 220 S985 -14 1050 56" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+<path d="M580 248 C720 -5 756 330 858 223 S985 -22 1050 54" fill="none" stroke="url(#pulse)" stroke-width="1.6" opacity=".55"/>
+</g><g transform="translate(860 31) scale(1.6)"><path d="M32 17Q20 8 4 10V49Q20 47 32 56Q44 47 60 49V10Q44 8 32 17V56 M13 23L23 26M13 33L23 36" fill="none" stroke="url(#pulse)" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5"/></g>
+</svg>
